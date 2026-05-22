@@ -1,0 +1,2 @@
+# Teknologi
+Ya kue
